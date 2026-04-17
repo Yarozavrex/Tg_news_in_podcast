@@ -1,0 +1,7 @@
+aiogram>=3.13,<4
+telethon>=1.36,<2
+httpx>=0.27,<1
+pydantic-settings>=2.5,<3
+python-dotenv>=1.0,<2
+soundfile>=0.12,<1
+voxcpm
